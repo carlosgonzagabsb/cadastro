@@ -1,0 +1,22 @@
+<div class="cadastro-incidente-container">
+  <h2>Cadastro de Incidente</h2>
+  <form [formGroup]="form" (ngSubmit)="cadastrar()">
+    <label>Título:</label>
+    <input type="text" formControlName="titulo" required />
+    @if (form.get('titulo')?.invalid && form.get('titulo')?.touched) {
+      <div class="erro">Título é obrigatório.</div>
+    }
+    <label>Descrição:</label>
+    <input type="text" formControlName="descricao" required />
+    @if (form.get('descricao')?.invalid && form.get('descricao')?.touched) {
+      <div class="erro">Descrição é obrigatória.</div>
+    }
+    <div style="display: flex; gap: 8px; margin-top: 12px;">
+      <button type="submit" class="btn btn-primary" [disabled]="form.invalid">Cadastrar</button>
+      <button type="button" class="btn btn-secondary" routerLink="/lista-incidentes">Voltar para Lista</button>
+    </div>
+    @if (sucesso) {
+      <div class="sucesso">{{ sucesso }}</div>
+    }
+  </form>
+</div>

@@ -1,0 +1,31 @@
+<!-- Login Form -->
+<div class="login-container">
+  <div class="row justify-content-center mt-5">
+    <div class="col-lg-4 col-md-6 col-sm-6"> 
+      <div class="card shadow">
+        <div class="card-title text-center border-bottom">
+          <h2 class="p-3">Login</h2>
+        </div>
+        <div class="card-body">
+          @if (erro) {
+            <div class="error-message">{{ erro }}</div>
+          }
+          <form [formGroup]="form" (ngSubmit)="autenticar()" autocomplete="off" novalidate>
+            <div class="mb-4">
+              <label for="email" class="form-label">Usuário</label>
+              <input type="text" class="form-control" placeholder="Informe o login" formControlName="email" id="email" />
+            </div>
+            <div class="mb-4">
+              <label for="senha" class="form-label">Senha</label>
+              <input type="password" class="form-control" placeholder="Informe a senha" formControlName="senha" id="senha" />
+            </div>
+            <div>
+              <button type="submit" class="btn btn-primary" [disabled]="form.invalid">Login</button>
+            </div>
+            <hr/>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

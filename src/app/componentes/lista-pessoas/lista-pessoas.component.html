@@ -1,0 +1,23 @@
+<div class="lista-pessoas-container">
+  <h2>Lista de Pessoas</h2>
+  <button class="btn btn-primary" routerLink="/cadastro-pessoa" style="margin-bottom:16px;">Cadastrar Novo</button>
+  <table style="width:100%;border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Telefone</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (pessoa of pessoas; track pessoa) {
+        <tr>
+          <td>{{ pessoa.nome }}</td>
+          <td>{{ pessoa.email }}</td>
+          <td>{{ pessoa.telefone }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+  <button class="btn btn-secondary" routerLink="/home" style="margin-top:16px;">Voltar para Home</button>
+</div>

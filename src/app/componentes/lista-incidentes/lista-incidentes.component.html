@@ -1,0 +1,21 @@
+<div class="lista-incidentes-container">
+  <h2>Lista de Incidentes</h2>
+  <button class="btn btn-primary" routerLink="/cadastro-incidente" style="margin-bottom:16px;">Cadastrar Novo Incidente</button>
+  <table style="width:100%;border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Título</th>
+        <th>Descrição</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (incidente of incidentes; track incidente) {
+        <tr>
+          <td>{{ incidente.titulo }}</td>
+          <td>{{ incidente.descricao }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+  <button class="btn btn-secondary" routerLink="/home" style="margin-top:16px;">Voltar para Home</button>
+</div>

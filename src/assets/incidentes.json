@@ -1,0 +1,5 @@
+[
+  { "id": 1, "titulo": "Incidente 1", "descricao": "Descrição do incidente 1" },
+  { "id": 2, "titulo": "Incidente 2", "descricao": "Descrição do incidente 2" },
+  { "id": 3, "titulo": "Incidente 3", "descricao": "Descrição do incidente 3" }
+]
